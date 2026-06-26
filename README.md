@@ -57,3 +57,13 @@ Example input scripts and detailed instructions are available in the MLIP-2 repo
 * Units follow those used in the MLIP package: eV, Å, and eV/Å.
 * The dataset is provided to facilitate reproducibility and further development of machine-learning interatomic potentials for defect-containing materials.
 * Users should ensure that the element order in the LAMMPS input is consistent with the trained model and the simulated structure.
+
+## Citation
+
+If you use this dataset or model, please cite the associated publication:
+
+[Full citation to be added after publication]
+
+## License
+
+The dataset and trained model are provided for research and reproducibility purposes. Please refer to the repository license file for terms of use.
