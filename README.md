@@ -66,4 +66,8 @@ If you use this dataset or model, please cite the associated publication:
 
 ## License
 
-The dataset and trained model are provided for research and reproducibility purposes. Please refer to the repository license file for terms of use.
+The training dataset and trained MTP model are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Users are free to share and adapt the material for any purpose, provided that appropriate credit is given.
+
+See the `LICENSE` file for details.
